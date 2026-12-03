@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "updated": "2026-12-03T00:00:00Z",
+  "routes": [
+    "apisfreellm-free-ai",
+    "arc-ovh-qwen",
+    "arc-ovh-mistral",
+    "ovh-gpt-oss"
+  ]
+}
